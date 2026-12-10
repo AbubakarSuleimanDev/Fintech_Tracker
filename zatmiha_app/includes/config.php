@@ -1,0 +1,3 @@
+<?php
+// Compatibility adapter to the single root production configuration.
+require_once dirname(__DIR__, 2) . '/includes/config.php';
