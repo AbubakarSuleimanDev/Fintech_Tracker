@@ -1751,6 +1751,18 @@ body.public {
     white-space: nowrap;
     box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
     transition: background var(--t-fast), transform var(--t-fast);
+    animation: pay 3s infinite;
+}
+@keyframes pay {
+    0%{
+        transform: scale(0.85);
+    }
+    50% {
+        transform: scale(1);
+    }
+    100% {
+        transform: scale(0.85);
+    }
 }
 .pay-now-trigger:hover { background: #059669; }
 .pay-now-trigger:active { transform: translateY(1px); }

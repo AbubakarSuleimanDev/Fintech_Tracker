@@ -13,7 +13,7 @@ $mobilePreviewUrl = 'zatmiha_app/index.php';
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101b32">
   <meta name="description" content="Explore ZATMIHA, a contribution management platform for organising member records, tracking weekly collections and reviewing contribution activity.">
-  <title>ZATMIHA — Contribution Management Platform</title>
+  <title>Fintech — Contribution Management Platform</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -23,15 +23,16 @@ $mobilePreviewUrl = 'zatmiha_app/index.php';
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="showcase.php" aria-label="ZATMIHA showcase home">
-        <span class="brand-mark" aria-hidden="true">ZT</span>
-        <span class="brand-copy"><strong>ZATMIHA</strong><small>Contribution Management System</small></span>
+        <!-- <span class="brand-mark" aria-hidden="true">ZT</span> -->
+         <span class="brand-mark" style="background: var(--green); color: white;">FT</span>
+        <strong style="font-size: 1.1rem; line-height: 1.1; color: white;">FINTECH <span style="color: #059669; font-style: italic;">Tracker</span></strong>
       </a>
       <span class="header-label"><span class="status-dot"></span> Interactive product demonstration</span>
     </div>
   </header>
 
   <main>
-    <section class="intro" aria-labelledby="page-title">
+    <!-- <section class="intro" aria-labelledby="page-title">
       <div class="intro-copy">
         <p class="eyebrow">A contribution management platform</p>
         <h1 id="page-title">Contributions, organised.<br><span>Records, accounted for.</span></h1>
@@ -54,13 +55,15 @@ $mobilePreviewUrl = 'zatmiha_app/index.php';
         </div>
         <p class="aside-footnote">Explore both directly in your browser. No installation required.</p>
       </aside>
-    </section>
+    </section> -->
 
     <section class="demo-section" aria-labelledby="demo-title">
       <div class="section-heading">
         <div>
-          <p class="eyebrow">Explore the product</p>
-          <h2 id="demo-title">See ZATMIHA in action</h2>
+          <!-- <p class="eyebrow">Explore the product</p> -->
+          <!-- <h2 id="demo-title">See ZATMIHA in action</h2> -->
+          <h3>Financial Contribution Management Platform</h3>
+          
         </div>
         <span class="live-label"><span class="status-dot"></span> Live interface preview</span>
       </div>
@@ -81,13 +84,13 @@ $mobilePreviewUrl = 'zatmiha_app/index.php';
           <iframe id="mobileFrame" src="<?= htmlspecialchars($mobilePreviewUrl, ENT_QUOTES, 'UTF-8') ?>" title="ZATMIHA mobile interface preview" loading="lazy"></iframe>
         </div>
       </div>
-      <p class="preview-note">These are working application views, not static mock-ups. Use the controls inside each preview to explore the available public features.</p>
+      <p class="preview-note">These are working application views, not static mock-ups. Use the controls inside each preview to explore the available features.</p>
     </section>
 
     <section class="capabilities" aria-labelledby="capabilities-title">
       <div class="section-heading compact-heading">
         <div><p class="eyebrow">Built around the workflow</p><h2 id="capabilities-title">The essentials, connected.</h2></div>
-        <p class="section-description">A practical set of tools for keeping contribution activity visible and member information organised.</p>
+        <!-- <p class="section-description">A practical set of tools for keeping contribution activity visible and member information organised.</p> -->
       </div>
       <div class="capability-grid">
         <article class="capability-card"><span class="capability-icon" aria-hidden="true">01</span><h3>Member records</h3><p>Browse member information and review individual contribution histories.</p></article>
@@ -115,7 +118,7 @@ $mobilePreviewUrl = 'zatmiha_app/index.php';
   </main>
 
   <footer class="site-footer">
-    <div class="footer-inner"><span><strong>ZATMIHA</strong> <span class="footer-muted">Contribution Management System</span></span><span class="footer-muted">Product demonstration · Web and mobile-first experiences</span></div>
+    <div class="footer-inner"><span><strong>FINTECH</strong> <span class="footer-muted">Contribution Management System</span></span><span class="footer-muted">Product demonstration · Web and mobile-first experiences</span></div>
   </footer>
 
   <script>

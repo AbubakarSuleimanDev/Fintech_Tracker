@@ -60,14 +60,14 @@ public_header('Home', (bool) $paymentReady);
 ?>
 
 <div class="dashboard-home">
-    <section class="dashboard-heading" aria-labelledby="dashboard-home-title">
+    <!-- <section class="dashboard-heading" aria-labelledby="dashboard-home-title">
         <div>
             <span class="dashboard-kicker">PUBLIC CONTRIBUTION PORTAL</span>
             <h1 id="dashboard-home-title">Contribution overview</h1>
             <p>Monitor weekly collections, member activity and contribution performance.</p>
         </div>
         <span class="dashboard-heading-mark" aria-hidden="true">ZT</span>
-    </section>
+    </section> -->
 
 <?php if ($cycle): ?>
     <section class="current-week">

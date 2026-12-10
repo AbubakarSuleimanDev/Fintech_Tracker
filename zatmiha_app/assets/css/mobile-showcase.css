@@ -258,7 +258,9 @@ body.mobile-showcase.admin { width: 100%; max-width: 480px; min-width: 320px; mi
 /* ============================================================
    ZATMIHA MOBILE DASHBOARD — FINAL PRESENTATION REFINEMENT
    ============================================================ */
-.mobile-showcase .dashboard-home { color: var(--mobile-ink); }
+.mobile-showcase .dashboard-home { 
+    color: var(--mobile-ink); 
+}
 .mobile-showcase .mobile-screen-heading {
     margin: 2px 1px 15px;
     align-items: center;

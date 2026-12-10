@@ -5,8 +5,8 @@
  */
 
 // --- Organization ------------------------------------------------
-define('APP_NAME',     'Zawiyyatut-Tijaniyya Fil Madrasatil Imam Hassan');
-define('APP_LOCATION', 'Ajaokuta, Kogi State');
+define('APP_NAME',     'FINTECH Tracker');
+define('APP_LOCATION', 'Abuja, Nigeria');
 define('APP_TIMEZONE', 'Africa/Lagos');
 define('APP_DEBUG',    false);   // set to false in production
 
@@ -74,7 +74,7 @@ define('DB_NAME',    $readDbSetting('name', 'ZATMIHA_DB_NAME'));
 define('DB_CHARSET', 'utf8mb4');
 
 // --- Session -----------------------------------------------------
-define('SESSION_NAME',            'ZT_SESSION');
+define('SESSION_NAME',            'FT_SESSION');
 define('SESSION_LIFETIME',        7200);   // 2 hours
 define('SESSION_COOKIE_SECURE',   true);  // true in production (HTTPS)
 define('SESSION_COOKIE_HTTPONLY', true);

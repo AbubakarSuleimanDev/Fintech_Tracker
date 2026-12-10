@@ -122,10 +122,10 @@ function public_header(string $title, bool $showPayNow = false): void
     <header class="site-header">
         <div class="container header-inner">
             <a href="<?= $basePath ?>/index.php" class="brand">
-                <span class="brand-mark">ZT</span>
+                <span class="brand-mark">FT</span>
                 <span class="brand-text">
-                    <strong style="font-size: 1.1rem; line-height: 1.1;">Zawiyyatut Tijaniyya</strong>
-                    <small style="font-size: 0.75rem; color: var(--gray-400); line-height: 1;">Fil Madrasatil Imam Hassan</small>
+                    <strong style="font-size: 1.1rem; line-height: 1.1; color: white;">FINTECH <span style="color: var(--navy-2); font-style: italic;">Tracker</span></strong>
+                    <!-- <small style="font-size: 0.75rem; color: var(--gray-400); line-height: 1;">Fil Madrasatil Imam Hassan</small> -->
                 </span>
             </a>
             <?php if ($showPayNow): ?>
