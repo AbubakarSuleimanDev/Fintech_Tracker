@@ -1,17 +1,71 @@
+
 name: Deploy ZATMIHA showcase to InfinityFree
 
 on:
   push:
     branches:
-      - main # Ensure your local branch is named 'main'
+      - main
+
+  workflow_dispatch:
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
+      # PHP is needed only to generate the credentials file.
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+
+      # Generate production database credentials securely.
+      - name: Generate Database Secrets
+        env:
+          ZATMIHA_DB_HOST: ${{ secrets.ZATMIHA_DB_HOST }}
+          ZATMIHA_DB_PORT: ${{ secrets.ZATMIHA_DB_PORT }}
+          ZATMIHA_DB_USER: ${{ secrets.ZATMIHA_DB_USER }}
+          ZATMIHA_DB_PASS: ${{ secrets.ZATMIHA_DB_PASS }}
+          ZATMIHA_DB_NAME: ${{ secrets.ZATMIHA_DB_NAME }}
+
+        run: |
+          php -r '
+          $config = [
+              "host" => getenv("ZATMIHA_DB_HOST"),
+              "port" => getenv("ZATMIHA_DB_PORT") ?: "3306",
+              "user" => getenv("ZATMIHA_DB_USER"),
+              "pass" => getenv("ZATMIHA_DB_PASS"),
+              "name" => getenv("ZATMIHA_DB_NAME"),
+          ];
+
+          foreach ($config as $key => $value) {
+              if ($value === false || $value === "") {
+                  fwrite(STDERR, "Missing database secret: " . $key . PHP_EOL);
+                  exit(1);
+              }
+          }
+
+          if (!is_dir("includes")) {
+              fwrite(STDERR, "includes directory not found." . PHP_EOL);
+              exit(1);
+          }
+
+          $content = "<?php\nreturn " . var_export($config, true) . ";\n";
+
+          if (file_put_contents("includes/secrets.php", $content) === false) {
+              fwrite(STDERR, "Could not generate secrets.php." . PHP_EOL);
+              exit(1);
+          }
+
+          chmod("includes/secrets.php", 0600);
+
+          echo "Database credentials file generated successfully.\n";
+          '
+
+      # Deploy the application and generated credentials.
       - name: Deploy via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:

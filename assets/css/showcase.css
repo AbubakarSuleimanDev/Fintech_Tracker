@@ -147,3 +147,18 @@ h1 span { color: #52627a; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+
+
+/* Fluid type for explanatory sections beneath the live project preview. */
+.capability-card h3 { font-size: clamp(0.75rem, 0.35vw + 0.68rem, 0.95rem); }
+.capability-card p, .build-panel > p:not(.eyebrow), .developer-copy { font-size: clamp(0.625rem, 0.72vw + 0.36rem, 0.9375rem); }
+.tech-list span, .developer-role, .developer-signoff, .footer-inner { font-size: clamp(0.625rem, 0.42vw + 0.42rem, 0.8125rem); }
+.capability-icon { font-size: clamp(0.625rem, 0.2vw + 0.55rem, 0.75rem); }
+.build-panel h2, .developer-panel h2 { font-size: clamp(1.25rem, 0.55vw + 1rem, 1.65rem); }
+.preview-note { font-size: clamp(0.625rem, 0.55vw + 0.42rem, 0.875rem); }
+@media (max-width: 640px) {
+  .capability-card h3 { font-size: 12px; }
+  .capability-card p { font-size: 10px; }
+  .build-panel > p:not(.eyebrow), .developer-copy { font-size: 12px; }
+  .tech-list span, .developer-role, .developer-signoff, .footer-inner, .preview-note { font-size: 10px; }
+}

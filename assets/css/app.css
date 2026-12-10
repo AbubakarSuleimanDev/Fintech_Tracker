@@ -2183,3 +2183,19 @@ body.public {
     .dashboard-home .stat-card { padding: 13px 12px; }
     .dashboard-home > .card { padding: 16px 14px; }
 }
+
+
+/* Public web navigation: desktop links, compact hamburger menu on phones.
+   The legacy fixed bottom tab bar is intentionally disabled. */
+.bottom-nav { display: none !important; }
+body.public { padding-bottom: 0 !important; }
+@media (max-width: 780px) {
+    .header-inner { position: relative; }
+    .public .nav-toggle { display: inline-flex; flex-direction: column; justify-content: center; align-items: center; width: 42px; height: 42px; margin-left: auto; border: 1px solid rgba(255,255,255,.18); border-radius: 9px; background: rgba(255,255,255,.06); }
+    .public .nav-toggle span { width: 20px; height: 2px; margin: 2.5px 0; background: #fff; }
+    .public .desktop-nav { display: none; position: absolute; z-index: 100; top: calc(100% + 8px); right: 16px; left: auto; width: min(270px, calc(100vw - 32px)); margin: 0; padding: 8px; flex-direction: column; align-items: stretch; gap: 2px; border: 1px solid rgba(255,255,255,.1); border-radius: 12px; background: var(--navy); box-shadow: 0 14px 32px rgba(0,0,0,.22); }
+    .public .desktop-nav.is-open { display: flex; }
+    .public .desktop-nav a { display: block; padding: 12px 13px; border-radius: 8px; font-size: .9rem; }
+    .public .desktop-nav a:hover, .public .desktop-nav a.active { background: rgba(255,255,255,.12); }
+    body.public { padding-bottom: 0 !important; }
+}
