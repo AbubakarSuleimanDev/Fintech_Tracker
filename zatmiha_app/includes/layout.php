@@ -232,8 +232,9 @@ function admin_header(string $title): void
             <a href="<?= $basePath ?>/admin/dashboard.php" class="admin-brand">
                 <span class="brand-mark">ZT</span>
                 <span class="brand-text">
-                    <strong>Admin</strong>
-                    <small>ZATMIHA</small>
+                    <strong style="font-size: 1.1rem; line-height: 1.1; color: white;">FINTECH <span style="color: var(--navy-2); font-style: italic;">Tracker</span></strong>
+                    <small style="color: white;">Admin</small>
+                    <!-- <small>ZATMIHA</small> -->
                 </span>
             </a>
             <nav class="admin-nav">

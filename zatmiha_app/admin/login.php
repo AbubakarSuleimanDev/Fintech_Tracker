@@ -274,8 +274,8 @@ $csrfToken = login_csrf_token();
             <input type="hidden" name="csrf_token" value="<?= e($csrfToken) ?>">
             <div class="neumorphic-input-group">
                 <label for="username">Username</label>
-                <input type="text" id="username" name="username" placeholder="username" required autofocus
-                       value="<?= e($_POST['username'] ?? '') ?>">
+                <input type="text" id="username"  name="username" placeholder="username"
+                       value="admin" title="Just click on the sign in button" disabled>
                 <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
                     <circle cx="12" cy="7" r="4"></circle>
@@ -284,7 +284,7 @@ $csrfToken = login_csrf_token();
 
             <div class="neumorphic-input-group">
                 <label for="password">Password</label>
-                <input type="password" id="password" name="password" placeholder="password" required>
+                <input type="password" id="password" name="password" title="Just click on the sign in button" placeholder="password" value="ZatmihaAdmin" disabled>
                 <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
                     <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
