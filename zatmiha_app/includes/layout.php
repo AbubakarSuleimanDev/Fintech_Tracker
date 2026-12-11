@@ -34,65 +34,6 @@ function render_pwa_head(): void {
     <!-- Fallback for iOS which doesn't always read manifests perfectly -->
     <link rel="apple-touch-icon" sizes="180x180" href="<?= $basePath ?>/assets/img/apple-touch-icon.png">
 
-    <?php if (strpos($_SERVER['HTTP_HOST'], 'localhost') !== false): ?>
-        <!-- Local development: keep using the normal same-origin PHP manifest. -->
-        <!-- <link rel="manifest" href="<?= $basePath ?>/manifest.php"> -->
-    <?php else: ?>
-        <!--
-            InfinityFree free-hosting workaround:
-            create the manifest in-page so Chrome does not request manifest.php
-            through InfinityFree's browser-verification layer.
-        -->
-        <!-- <script>
-        (function () {
-            if (!window.Blob || !window.URL || !URL.createObjectURL) {
-                console.error('ZATMIHA: this browser cannot create a Blob-based web manifest.');
-                return;
-            }
-
-            var appRoot = window.location.origin + <?= json_encode($basePath) ?>;
-            var manifestData = {
-                name: 'ZATMIHA',
-                short_name: 'ZATMIHA',
-                description: 'Weekly Contribution Management',
-                id: appRoot + '/',
-                scope: appRoot + '/',
-                start_url: appRoot + '/index.php',
-                display: 'standalone',
-                prefer_related_applications: false,
-                background_color: '#0f172a',
-                theme_color: '#059669',
-                icons: [
-                    {
-                        src: appRoot + '/assets/img/icon-192x192.png',
-                        sizes: '192x192',
-                        type: 'image/png'
-                    },
-                    {
-                        src: appRoot + '/assets/img/icon-512x512.png',
-                        sizes: '512x512',
-                        type: 'image/png'
-                    }
-                ]
-            };
-
-            var manifestBlob = new Blob(
-                [JSON.stringify(manifestData)],
-                { type: 'application/manifest+json' }
-            );
-            var manifestUrl = URL.createObjectURL(manifestBlob);
-            var manifestLink = document.createElement('link');
-            manifestLink.rel = 'manifest';
-            manifestLink.href = manifestUrl;
-            document.head.appendChild(manifestLink); -->
-
-            // Keep the Blob URL valid for the full lifetime of this page.
-            <!-- window.addEventListener('pagehide', function () {
-                URL.revokeObjectURL(manifestUrl);
-            }, { once: true });
-        })();
-        </script>
-    <?php endif; ?> -->
     <?php
 }
 
@@ -113,7 +54,7 @@ function public_header(string $title, bool $showPayNow = false): void
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0f172a">
-    <title><?= e($title) ?> · ZATMIHA</title>
+    <title><?= e($title) ?> · FINTECH</title>
     <link rel="stylesheet" href="<?= $basePath ?>/assets/css/app.css?v=<?= asset_version('assets/css/app.css') ?>">
     <link rel="stylesheet" href="<?= $basePath ?>/assets/css/mobile-showcase.css?v=<?= asset_version('assets/css/mobile-showcase.css') ?>">
     <!-- Browser preview only: the mobile showcase does not prompt visitors to install. -->
@@ -125,7 +66,6 @@ function public_header(string $title, bool $showPayNow = false): void
                 <span class="brand-mark">FT</span>
                 <span class="brand-text">
                     <strong style="font-size: 1.1rem; line-height: 1.1; color: white;">FINTECH <span style="color: var(--navy-2); font-style: italic;">Tracker</span></strong>
-                    <!-- <small style="font-size: 0.75rem; color: var(--gray-400); line-height: 1;">Fil Madrasatil Imam Hassan</small> -->
                 </span>
             </a>
             <?php if ($showPayNow): ?>
@@ -145,14 +85,6 @@ function public_header(string $title, bool $showPayNow = false): void
 
     <main class="site-main">
         <div class="container">
-
-        <div id="pwa-install-container" class="pwa-install-wrap" hidden>
-            <button id="pwa-install-btn" class="pwa-install-btn" type="button" aria-describedby="pwa-install-status">
-                <span aria-hidden="true">📲</span>
-                <span>Install App on Device</span>
-            </button>
-            <p id="pwa-install-status" class="pwa-install-status" role="status" aria-live="polite"></p>
-        </div>
     <?php
 }
 
@@ -221,20 +153,18 @@ function admin_header(string $title): void
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0f172a">
-    <title><?= e($title) ?> · Admin · ZATMIHA</title>
+    <title><?= e($title) ?> · Admin · FINTECH</title>
     <link rel="stylesheet" href="<?= $basePath ?>/assets/css/app.css?v=<?= asset_version('assets/css/app.css') ?>">
     <link rel="stylesheet" href="<?= $basePath ?>/assets/css/mobile-showcase.css?v=<?= asset_version('assets/css/mobile-showcase.css') ?>">
-    <!-- Browser preview only: the mobile showcase does not prompt visitors to install. -->
 </head>
 <body class="admin mobile-showcase">
     <div class="admin-shell">
         <aside class="admin-sidebar" data-admin-sidebar>
             <a href="<?= $basePath ?>/admin/dashboard.php" class="admin-brand">
-                <span class="brand-mark">ZT</span>
+                <span class="brand-mark">FT</span>
                 <span class="brand-text">
                     <strong style="font-size: 1.1rem; line-height: 1.1; color: white;">FINTECH <span style="color: var(--navy-2); font-style: italic;">Tracker</span></strong>
                     <small style="color: white;">Admin</small>
-                    <!-- <small>ZATMIHA</small> -->
                 </span>
             </a>
             <nav class="admin-nav">
