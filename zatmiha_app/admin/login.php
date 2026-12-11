@@ -27,7 +27,7 @@ $csrfToken = login_csrf_token();
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Admin Login · <?= e(APP_NAME) ?></title>
+    <title>Admin Login · FINTECH</title>
     <link rel="stylesheet" href="../assets/css/app.css">
     <style>
         /* ============================================================
@@ -257,9 +257,7 @@ $csrfToken = login_csrf_token();
     <div class="login-card">
         <a href="../index.php" class="brand">
             <span class="brand-mark">FT</span>
-            <!-- <div class="brand-image"><img src="../assets/img/Imam-Hassan-webp.webp" alt="Imam-Hassan-pic"></div> -->
             <span class="brand-text">
-                <!-- <strong><?= e(APP_NAME) ?></strong> -->
                  <strong style="font-size: 20px;"><span style="color: var(--navy-2); font-style:italic;">Fintech</span> Tracker</strong>
                 <small style="opacity: 0.8; padding-top: 0.5rem;">Administrator Login</small>
             </span>

@@ -26,7 +26,7 @@ function asset_version(string $relativePath): string
 function render_pwa_head(): void {
     $basePath = BASE_URL; 
     ?>
-    <meta name="google-site-verification" content="CfieBhCmjoCS_IrIXw3gdYSB_SOXYf2vpOLGtgPczDA" />
+    <meta name="google-site-verification" content="PLMWoNpkxBKJam3UDhh5bZ40ERAvJMx4WAiYJjfpja8" />
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
