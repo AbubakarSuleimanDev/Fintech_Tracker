@@ -67,10 +67,7 @@ function public_header(string $title, bool $showPayNow = false): void
                     <!-- <small style="font-size: 0.75rem; color: var(--gray-400); line-height: 1;">Fil Madrasatil Imam Hassan</small> -->
                 </span>
             </a>
-            <button type="button" class="nav-toggle" data-nav-toggle
-                aria-label="Open navigation menu" aria-controls="public-navigation" aria-expanded="false">
-                <span></span><span></span><span></span>
-            </button>
+            
             <nav class="desktop-nav" id="public-navigation" data-nav aria-label="Main navigation">
                 <a href="<?= $basePath ?>/index.php"<?= $current === 'index.php' ? ' class="active"' : '' ?>>Overview</a>
                 <a href="<?= $basePath ?>/members.php"<?= $current === 'members.php' ? ' class="active"' : '' ?>>Members</a>
@@ -78,13 +75,21 @@ function public_header(string $title, bool $showPayNow = false): void
                 <a href="<?= $basePath ?>/rankings.php"<?= $current === 'rankings.php' ? ' class="active"' : '' ?>>Rankings</a>
                 <a href="<?= $basePath ?>/admin/dashboard.php"<?= $current === 'admin/dashboard.php' ? ' class="active"' : '' ?>>Admin</a>
             </nav>
-            <?php if ($showPayNow): ?>
-                <button type="button" class="pay-now-trigger" id="pay-now-open" aria-haspopup="dialog" aria-controls="pay-now-modal">
-                    <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M2 10h20"></path><path d="M6 15h3"></path></svg>
-                    <span>Pay Now</span>
-                </button>
-            <?php endif; ?>
+            
+       <div style="display: flex; justify-content: center; align-items: center; gap: 1rem;">
+         <?php if ($showPayNow): ?>
+            <button type="button" class="pay-now-trigger" id="pay-now-open" aria-haspopup="dialog" aria-controls="pay-now-modal">
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M2 10h20"></path><path d="M6 15h3"></path></svg>
+                <span>Pay Now</span>
+            </button>
+        <?php endif; ?>
+
+            <button type="button" class="nav-toggle" data-nav-toggle
+                aria-label="Open navigation menu" aria-controls="public-navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
         </div>
+       </div>
     </header>
 
     <?php if ($flash): ?>
